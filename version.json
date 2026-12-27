@@ -1,6 +1,6 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "notes": "No more pop-up: just say yes or no. Give me any name you like in Settings, and I answer to it.",
- "sha256": "42b104fc8ee548d85fa9d4853cfaae923669c7b9cd9f361015bc38600dcee589"
+ "versionCode": 8,
+ "versionName": "1.7",
+ "notes": "Hears your full sentence. Can answer only to your voice: see Settings, Only my voice. Remembers your chats.",
+ "sha256": "bff502826bf0398cd8088027ddf4a062845224642b5fb7bafc68feb540962068"
 }
