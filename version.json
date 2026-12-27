@@ -1,6 +1,6 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
- "notes": "Presses OK after your PIN, closes apps, talks to you while it works, and has a new opening animation.",
- "sha256": "7ed45b5e48dc45e0e93a0f465caea0171b3731bdf9d223ea1183a766dffcfb6d"
+ "versionCode": 6,
+ "versionName": "1.5",
+ "notes": "10 voices to choose from in Settings. Answer Charvis by voice: just say yes or no. Faster replies. Short two-word unlock phrases work.",
+ "sha256": "ee3d82945af701b2b850093c0975e9acd1e5feed7b12f0b0f0277f7537759b87"
 }
