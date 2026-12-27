@@ -1,6 +1,6 @@
 {
- "versionCode": 10,
- "versionName": "1.9",
- "notes": "Calls you like a phone call for alarms, reminders and important messages. Watches LinkedIn and Indeed job news in your notifications and email, and calls you about it.",
- "sha256": "a78b62e65b307bf253c21e232b611cbd7e0ffe3803fbf3890c20014b00625ad1"
+ "versionCode": 11,
+ "versionName": "1.10",
+ "notes": "Switches itself off when you pay, or when you hold the mic bubble. The microphone opens sooner after a question, and a clear yes counts at once.",
+ "sha256": "4edd38d10f2ae5ddeffb46c4bd025128c90ba8b8d128af95e54afe6f1ddeb50a"
 }
