@@ -1,6 +1,6 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
- "notes": "10 voices to choose from in Settings. Answer Charvis by voice: just say yes or no. Faster replies. Short two-word unlock phrases work.",
- "sha256": "ee3d82945af701b2b850093c0975e9acd1e5feed7b12f0b0f0277f7537759b87"
+ "versionCode": 7,
+ "versionName": "1.6",
+ "notes": "No more pop-up: just say yes or no. Give me any name you like in Settings, and I answer to it.",
+ "sha256": "42b104fc8ee548d85fa9d4853cfaae923669c7b9cd9f361015bc38600dcee589"
 }
