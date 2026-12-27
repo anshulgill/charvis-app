@@ -1,6 +1,6 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
- "notes": "Hears your full sentence. Can answer only to your voice: see Settings, Only my voice. Remembers your chats.",
- "sha256": "bff502826bf0398cd8088027ddf4a062845224642b5fb7bafc68feb540962068"
+ "versionCode": 9,
+ "versionName": "1.8",
+ "notes": "Finishes whole jobs by itself and asks once at the end. Choices you can tap or say. Messages in one step. Listens with the screen off, and hears its name better in noise.",
+ "sha256": "7d3655c47e366c1220fc39e1f28d0ed28f43353c62cc40cef4bc085737d1277e"
 }
