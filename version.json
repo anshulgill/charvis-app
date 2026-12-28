@@ -1,6 +1,6 @@
 {
- "versionCode": 11,
- "versionName": "1.10",
- "notes": "Switches itself off when you pay, or when you hold the mic bubble. The microphone opens sooner after a question, and a clear yes counts at once.",
- "sha256": "4edd38d10f2ae5ddeffb46c4bd025128c90ba8b8d128af95e54afe6f1ddeb50a"
+ "versionCode": 12,
+ "versionName": "1.11",
+ "notes": "Fixes phone control switching off by mistake. It now goes off only for real payment and bank apps, says which app caused it, and lets you exclude one.",
+ "sha256": "90099cce607e2e6b54c64465c40a7be0d283380b029097cca3ae469cc0e40443"
 }
